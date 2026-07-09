@@ -10,16 +10,11 @@ A production-ready MERN stack + IoT access management platform with premium UI, 
 
 ## Run locally
 
-1. Start MongoDB on `mongodb://127.0.0.1:27017/smart-secure-access`
-2. In `server/.env`, configure your environment variables
+1. Start MongoDB on mongodb://127.0.0.1:27017/smart-secure-access`n2. In server/.env, configure your environment variables
 3. Install dependencies
-   - `cd client && npm install`
-   - `cd ../server && npm install`
-4. Run the backend
-   - `cd server && npm run dev`
-5. Run the frontend
-   - `cd client && npm run dev`
-
+   - cd client && npm install`n   - cd ../server && npm install`n4. Run the backend
+   - cd server && npm run dev`n5. Run the frontend
+   - cd client && npm run dev`n
 ## Demo login
 
-- Admin: `admin@secureaccess.com` / `admin123`
+- Admin: dmin@secureaccess.com / dmin123
